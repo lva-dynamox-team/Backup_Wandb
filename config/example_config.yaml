@@ -1,0 +1,109 @@
+# ============================================================
+# W&B Project Archiver Configuration
+# ============================================================
+
+# W&B entity (user or team name)
+entity: "your-wandb-entity"
+
+
+# ============================================================
+# Projects
+# ============================================================
+
+# List of W&B projects to process.
+# You can include one or multiple projects.
+projects:
+  - "project-name-1"
+  - "project-name-2"
+
+
+# ============================================================
+# Output directories
+# ============================================================
+
+# Root directory where backups and generated files will be stored.
+# This directory should NOT be committed to Git.
+archive_dir: "wandb_archive"
+
+# Directory for inventory reports.
+reports_dir: "reports"
+
+
+# ============================================================
+# Inventory
+# ============================================================
+
+inventory:
+
+  # Include run-level information.
+  include_runs: true
+
+  # Inspect files associated with each run.
+  include_run_files: true
+
+  # Inspect W&B artifacts.
+  include_artifacts: true
+
+  # Include individual artifact versions.
+  include_artifact_versions: true
+
+
+# ============================================================
+# Backup
+# ============================================================
+
+backup:
+
+  # Run metadata
+  metadata: true
+
+  # W&B run configuration
+  config: true
+
+  # Summary metrics
+  summary: true
+
+  # Full metric history
+  history: true
+
+  # Files associated with runs
+  run_files: true
+
+  # W&B artifacts
+  artifacts: true
+
+
+# ============================================================
+# History export
+# ============================================================
+
+history:
+
+  # Preferred format for metric histories
+  format: "parquet"
+
+
+# ============================================================
+# Download behavior
+# ============================================================
+
+download:
+
+  # Do not overwrite existing files by default.
+  overwrite: false
+
+  # Skip already downloaded files when possible.
+  resume: true
+
+
+# ============================================================
+# Safety
+# ============================================================
+
+cleanup:
+
+  # Cleanup operations should default to dry-run mode.
+  dry_run: true
+
+  # Actual deletion must always be explicitly enabled.
+  allow_delete: false
