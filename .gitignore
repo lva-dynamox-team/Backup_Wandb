@@ -1,0 +1,127 @@
+```gitignore
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+
+# ============================================================
+# Environment variables and credentials
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+# Local configuration files
+config/config.yaml
+config/local_config.yaml
+
+
+# ============================================================
+# Weights & Biases
+# ============================================================
+
+wandb/
+
+# Local W&B archive / backup
+wandb_archive/
+archive/
+backup/
+
+
+# ============================================================
+# Large experiment files
+# ============================================================
+
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+
+# ============================================================
+# Generated reports and manifests
+# ============================================================
+
+reports/*.csv
+reports/*.json
+reports/*.parquet
+
+# Keep the reports directory in Git if a .gitkeep file is used
+!reports/.gitkeep
+
+
+# ============================================================
+# Logs and temporary files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+
+tmp/
+temp/
+
+
+# ============================================================
+# Jupyter
+# ============================================================
+
+.ipynb_checkpoints/
+
+
+# ============================================================
+# IDEs / Editors
+# ============================================================
+
+.vscode/
+.idea/
+
+# Vim
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+
+# ============================================================
+# Testing / coverage
+# ============================================================
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+# ============================================================
+# Type checking / linting caches
+# ============================================================
+
+.mypy_cache/
+.ruff_cache/
+```
