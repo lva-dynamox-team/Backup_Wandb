@@ -510,10 +510,10 @@ Large files should instead be stored on local disks, servers, or other appropria
 
 Development is planned in the following stages:
 
-- [ ] Implement project inventory
-- [ ] Inventory runs and associated files
-- [ ] Inventory artifacts and artifact versions
-- [ ] Estimate storage usage
+- [x] Implement project inventory
+- [x] Inventory runs and associated files
+- [x] Inventory artifacts and artifact versions
+- [x] Estimate storage usage
 - [ ] Identify the largest storage consumers
 - [ ] Export inventory reports to CSV
 - [ ] Implement metadata/config/summary backup
