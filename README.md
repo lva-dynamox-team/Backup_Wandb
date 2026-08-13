@@ -514,11 +514,11 @@ Development is planned in the following stages:
 - [x] Inventory runs and associated files
 - [x] Inventory artifacts and artifact versions
 - [x] Estimate storage usage
-- [ ] Identify the largest storage consumers
-- [ ] Export inventory reports to CSV
-- [ ] Implement metadata/config/summary backup
-- [ ] Implement metric history backup
-- [ ] Implement run file downloads
+- [x] Identify the largest storage consumers
+- [x] Export inventory reports to CSV
+- [x] Implement metadata/config/summary backup
+- [x] Implement metric history backup
+- [x] Implement run file downloads
 - [ ] Implement artifact downloads
 - [ ] Support resuming interrupted downloads
 - [ ] Generate backup manifests
