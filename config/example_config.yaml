@@ -110,20 +110,19 @@ cleanup:
 
 transfer:
 
-  # Temporary local staging directory
-  staging_dir: "D:/wandb_staging"
-
-  # Approximate maximum size of each local batch
-  batch_size_gb: 50
-
-  # Upload completed batches to Google Drive
   upload_to_drive: true
 
-  # rclone remote configured for Google Drive
   drive_remote: "gdrive"
 
-  # Destination directory in Google Drive
   drive_path: "WandB_Backup"
 
-  # Remove local batch only after remote verification
+  verify_remote: true
+
   remove_local_after_verification: true
+
+  runs:
+    batch_size_gb: 2
+    max_runs_per_batch: 500
+
+  artifacts:
+    batch_size_gb: 50
